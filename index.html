@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard</title>
+
+    <link rel="stylesheet" href="../assets/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/global.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary mb-3">
+        <div class="container">
+            <a class="navbar-brand " href="#">Dashboard</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="../pages/home.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Ahmed Hossam
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../pages/dashboard.html">Dashboard</a></li>
+                            <li><a class="dropdown-item" href="../pages/register.html">create new user</a></li>
+                            <li><a class="dropdown-item" href="#">Logout</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <section id="Dashboard">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="item">
+                        <div class="card text-center d-block m-auto py-3 px-4">
+                            <img src="../assets/images/default-8da67953.png" style="width: 100px;" class="card-img-top"
+                                alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="fa-solid fa-pen-to-square text-success fs-6 mb-4" style="cursor: pointer;" onclick="editName()"></i>Ahmed Hossam</h5>
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="item">
+                                            <h6><i class="fa-solid fa-pen-to-square text-success fs-6" style="cursor: pointer;" onclick="editEmail()"></i> Email:</h6>
+                                        </div>
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="item">
+                                            <p>ah4792321@gmail.com</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="item">
+                                            <h6><i class="fa-solid fa-pen-to-square text-success fs-6" style="cursor: pointer;" onclick="editGender()"></i> Gender:</h6>
+                                        </div>
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="item">
+                                            <p>Male</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-5">
+                                        <div class="item">
+                                            <h6><i class="fa-solid fa-pen-to-square text-success fs-6" style="cursor: pointer;" onclick="editPass()"></i> Password:
+                                            </h6>
+                                        </div>
+                                    </div>
+                                    <div class="col-7">
+                                        <div class="item">
+                                            <p></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-9 links">
+                    <div class="item bg-light py-3 px-4 rounded-4">
+                        <nav class="mb-4">
+                            <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                                <button class="nav-link active" id="nav-admins-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-admins" type="button" role="tab" aria-controls="nav-admins"
+                                    aria-selected="true">Admins</button>
+                                <button class="nav-link" id="nav-clients-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-clients" type="button" role="tab" aria-controls="nav-clients"
+                                    aria-selected="false">Clients</button>
+                                <button class="nav-link" id="nav-products-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-products" type="button" role="tab" aria-controls="nav-products"
+                                    aria-selected="false">Products</button>
+
+                            </div>
+                        </nav>
+                        <div class="tab-content" id="nav-tabContent">
+                            <div class="tab-pane fade show active" id="nav-admins" role="tabpanel"
+                                aria-labelledby="nav-admins-tab" tabindex="0">
+                                <div class="row">
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/admin-73b4bb98.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Ahmed Hossam</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>ah4792321@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/admin-73b4bb98.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Omar Emad</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>omda@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/admin-73b4bb98.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Ali Motawea</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Ali@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/admin-73b4bb98.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Ziad Raed</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>zoz@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/admin-73b4bb98.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Youssef Hossam</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>joo@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/admin-73b4bb98.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Adham Hossam</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>doma1@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/admin-73b4bb98.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Louai Mostafa</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Lol@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/admin-73b4bb98.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Mohammed Emad</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Midoo@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="tab-pane fade" id="nav-clients" role="tabpanel"
+                                aria-labelledby="nav-clients-tab" tabindex="0">
+                                <div class="row">
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/client-d3d35e30.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Ahmed Hossam</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>ah4792321@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Age:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>21</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Job title:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Programmer</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/client-d3d35e30.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Omar Emad</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>omda@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Age:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>19</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Job title:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Programmer</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/client-d3d35e30.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Mohammed Emad</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Midoo@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Age:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>24</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Job title:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Teacher</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/client-d3d35e30.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Youssef Osama</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>joo@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Age:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>21</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Job title:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Doctor</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <div class="item">
+                                            <div class="card text-center d-block m-auto py-2 px-3 mb-3"
+                                                style="background-color: #E6F2DD;">
+                                                <img src="../assets/images/client-d3d35e30.png" style="width: 100px;"
+                                                    class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Ali Mohammed</h5>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Email:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Lol@gmail.com</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Gender:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Male</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Age:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>26</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-4">
+                                                            <div class="item">
+                                                                <h6>Job title:</h6>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-8">
+                                                            <div class="item">
+                                                                <p>Graphic designer</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="buttons">
+                                                        <button class="btn btn-danger w-100">Ban</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="tab-pane fade" id="nav-products" role="tabpanel"
+                                aria-labelledby="nav-products-tab" tabindex="0">
+                                <div class="table-responsive">
+                                    <table class="table table-striped table-success  ">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">title</th>
+                                            <th scope="col">price</th>
+                                            <th scope="col">quantity</th>
+                                            <th scope="col">status</th>
+                                            <th scope="col">created_at</th>
+                                            <th scope="col">Options</th>
+
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+
+
+                                            <th scope="row">1</th>
+                                            <td>Nike Air Max 270 5200</td>
+                                            <td>5200</td>
+                                            <td>15</td>
+                                            <td><span class="badge text-bg-success">Available</span></td>
+                                            <td>2026-06-10</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">2</th>
+                                            <td>Adidas Ultraboost 5 6800</td>
+                                            <td>6800</td>
+                                            <td>8</td>
+                                            <td><span class="badge text-bg-success">Available</span></td>
+                                            <td>2026-06-9</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">3</th>
+                                            <td>Puma RS-X 4300</td>
+                                            <td>4300</td>
+                                            <td>12</td>
+                                            <td><span class="badge text-bg-success">Available</span></td>
+                                            <td>2026-06-8</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">4</th>
+                                            <td>New Balance 574</td>
+                                            <td>3900</td>
+                                            <td>0</td>
+                                            <td><span class="badge text-bg-danger">out of stock</span></td>
+                                            <td>2026-06-7</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">5</th>
+                                            <td>Skechers Go Walk 7</td>
+                                            <td>3100</td>
+                                            <td>20</td>
+                                            <td><span class="badge text-bg-success">Available</span></td>
+                                            <td>2026-06-6</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">6</th>
+                                            <td>Nike Revolution 8</td>
+                                            <td>2800</td>
+                                            <td>25</td>
+                                            <td><span class="badge text-bg-success">Available</span></td>
+                                            <td>2026-06-5</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">7</th>
+                                            <td>Adidas Runfalcon 5</td>
+                                            <td>2500</td>
+                                            <td>18</td>
+                                            <td><span class="badge text-bg-success">Available</span></td>
+                                            <td>2026-06-4</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">8</th>
+                                            <td>Converse Chuck Taylor</td>
+                                            <td>3500</td>
+                                            <td>0</td>
+                                            <td><span class="badge text-bg-danger">out of stock</span></td>
+                                            <td>2026-06-3</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">9</th>
+                                            <td>Puma RS-X 4300</td>
+                                            <td>3300</td>
+                                            <td>10</td>
+                                            <td><span class="badge text-bg-success">Available</span></td>
+                                            <td>2026-06-2</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">10</th>
+                                            <td>Under Armour Charged Assert</td>
+                                            <td>4700</td>
+                                            <td>7</td>
+                                            <td><span class="badge text-bg-success">Available</span></td>
+                                            <td>2026-06-1</td>
+                                            <td>
+                                                <div class="buttons">
+                                                    <button class="btn btn-info me-2" onclick="editProduct()">Edit</button>
+                                                    <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="../assets/js/sweetalert2.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/index.js"></script>
+
+
+
+
+</body>
+
+</html>

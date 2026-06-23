@@ -1,0 +1,21 @@
+body{
+    background: #093028;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #237A57, #093028);
+background: linear-gradient(to right, #237A57, #093028);
+ font-family: "Oswald", sans-serif;
+}
+
+.links .nav-tabs .nav-link{
+color: #000;
+}
+
+.links .nav-tabs .nav-link.active{
+color: #237A57;
+}
+
+table.table{
+    width: max-content;
+    min-width: 100%;
+    align-items: center;
+    justify-content: center;
+}
